@@ -474,11 +474,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793061635,
-        "narHash": "sha256-UOUEMRxXWhfj72okkdro6h5Pzv9E3EICyIgDeCYst9s=",
+        "lastModified": 1795228884,
+        "narHash": "sha256-75jai0yot6VJhK//jE5iSbIH+nmuEExu93HEse1JEL4=",
         "owner": "xhos",
         "repo": "nagomi-core",
-        "rev": "99aa9f9c226b579aa0a8fdc6abf0708e3ec4b3ff",
+        "rev": "74d534f501ec852b30f2213a1e484d7b452c920a",
         "type": "github"
       },
       "original": {
