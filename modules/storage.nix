@@ -31,7 +31,7 @@ in {
   options.services.nagomi.storage = {
     package = mkOption {
       type = types.package;
-      default = pkgs.garage;
+      default = pkgs.garage_2;
       description = "garage package";
     };
 
