@@ -14,7 +14,7 @@ A self-hosted personal finance tracker. This repo is the NixOS module that runs 
 | [nagomi-statements](https://github.com/xhos/nagomi-statements) | Statement parsing | 55559 |
 | [nagomi-email-parser](https://github.com/xhos/nagomi-email-parser) | Bank email ingest | 55557 |
 | [nagomi-connector](https://github.com/xhos/nagomi-connector) | Wise and SnapTrade sync | 55558 |
-| [nagomi-mcp](https://github.com/xhos/nagomi-mcp) | MCP server. Not part of this module | 55553 |
+| [nagomi-mcp](https://github.com/xhos/nagomi-mcp) | MCP server, runs next to the AI client over stdio. Not part of this module | |
 | [nagomi-protos](https://github.com/xhos/nagomi-protos) | Shared protobuf definitions | |
 
 ## usage
