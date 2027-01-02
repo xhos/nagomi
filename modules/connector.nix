@@ -15,8 +15,6 @@ in {
     };
 
   config = mkIf (cfg.enable && svc.enable) {
-    # snaptrade app credentials (SNAPTRADE_CLIENT_ID / SNAPTRADE_CONSUMER_KEY)
-    # go in the service's secretsFile; wise needs nothing beyond the per-user token
     services.nagomi.connector.environment = nagomi.mkEnv {
       GRPC_PORT = "127.0.0.1:${toString svc.port}";
       LOG_LEVEL = cfg.logLevel;
